@@ -1,0 +1,23 @@
+@config "../tailwind.config.js";
+@import "tailwindcss/preflight";
+@import "tailwindcss/theme";
+@import "tailwindcss/utilities";
+
+
+.custom-list {
+    list-style: none;
+    padding: 0;
+}
+
+.custom-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 4px;
+}
+
+.custom-list li::before {
+    content: "•";
+    font-size: 20px;
+    line-height: 1;
+}
