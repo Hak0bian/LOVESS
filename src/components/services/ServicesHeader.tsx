@@ -1,7 +1,6 @@
 import google from '../../assets/images/2.png'
 import app from '../../assets/images/3.png'
 
-
 const ServicesHeader = () => {
   return (
     <div>

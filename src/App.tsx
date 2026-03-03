@@ -1,8 +1,22 @@
-import { Routes, Route } from 'react-router-dom'
+import { useEffect } from 'react';
+import { Routes, Route, useLocation } from 'react-router-dom'
 import Layout from './components/Layout'
-import { HomePage, ClientPage, WorkerPage, ContactUsPage, ServicesPage, CarWashingPage, EducationPage, CleaningPage } from './pages'
+import { HomePage, ClientPage, WorkerPage, ContactUsPage, ServicesPage } from './pages'
+import { categoriesThunk } from './store/slices/categoriesSlice/categoriesThunk';
+import { useAppDispatch } from './store/hooks';
 
 const App = () => {
+  const { pathname } = useLocation();
+  const dispatch = useAppDispatch()
+
+  useEffect(() => {
+    dispatch(categoriesThunk())
+  }, [])
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, [pathname]);
+
   return (
     <div className="bg-[#E5DBFD]">
       <Routes>
@@ -12,12 +26,8 @@ const App = () => {
           <Route path='/worker' element={<WorkerPage />} />
           <Route path='/contact-us' element={<ContactUsPage />} />
           <Route path='/services' element={<ServicesPage />} />
-          <Route path='/services/car-wash' element={<CarWashingPage />} />
-          <Route path='/services/education' element={<EducationPage />} />
-          <Route path='/services/cleaning' element={<CleaningPage />} />
         </Route>
       </Routes>
-
     </div>
   )
 }

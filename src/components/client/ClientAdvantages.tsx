@@ -31,7 +31,7 @@ const ClientAdvantages = () => {
                     <div className='bg-white px-4 py-5 text-center rounded-2xl flex flex-col items-center min-h-100'>
                         <img src={good} className='rounded-2xl w-35 mb-5' />
                         <h4 className='text-lg font-semibold pb-5 capitalize'>Հուսալի մասնագետներ</h4>
-                        <p className='text-[13px] text-gray-500'>Lovess հարթակում յուրաքանչյուր մասնագետ ստուգված է։ Պատվիրատուն կարող է ծանոթանալ յուրաքանչյուր մասնագետի մասին կարծիքներին, ինչպես նաև տեսնել մասնագետի վարկանիշը։</p>
+                        <p className='text-[13px] text-gray-500'>Fenix հարթակում յուրաքանչյուր մասնագետ ստուգված է։ Պատվիրատուն կարող է ծանոթանալ յուրաքանչյուր մասնագետի մասին կարծիքներին, ինչպես նաև տեսնել մասնագետի վարկանիշը։</p>
                     </div>
                 </SwiperSlide>
 
@@ -39,7 +39,7 @@ const ClientAdvantages = () => {
                     <div className='bg-white px-4 py-5 text-center rounded-2xl flex flex-col items-center min-h-100'>
                         <img src={team} className='rounded-2xl w-35 mb-5' />
                         <h4 className='text-lg font-semibold pb-5 capitalize'>Սպասարկման փորձառու թիմ</h4>
-                        <p className='text-[13px] text-gray-500'>Հարցե՞ր ունեք կամ առաջարկնե՞ր։ Lovess-ի հաճախորդների սպասարկման թիմը միշտ պատրաստ է պատասխանելու ձեր բոլոր հարցերին։</p>
+                        <p className='text-[13px] text-gray-500'>Հարցե՞ր ունեք կամ առաջարկնե՞ր։ Fenix-ի հաճախորդների սպասարկման թիմը միշտ պատրաստ է պատասխանելու ձեր բոլոր հարցերին։</p>
                     </div>
                 </SwiperSlide>
 
@@ -47,7 +47,7 @@ const ClientAdvantages = () => {
                     <div className='bg-white px-4 py-5 text-center rounded-2xl flex flex-col items-center min-h-100'>
                         <img src={all} className='rounded-2xl w-35 mb-5' />
                         <h4 className='text-lg font-semibold pb-5 capitalize'>Ամեն ինչ մեկ վայրում</h4>
-                        <p className='text-[13px] text-gray-500'>Lovess-ին առաջարկում է ամեն ինչ մեկում. սա հարթակ է, որտեղ պատվերի սկզբից մինչև վճարումներ և ավարտ կատարվում են մեկ հավելվածում։</p>
+                        <p className='text-[13px] text-gray-500'>Fenix-ին առաջարկում է ամեն ինչ մեկում. սա հարթակ է, որտեղ պատվերի սկզբից մինչև վճարումներ և ավարտ կատարվում են մեկ հավելվածում։</p>
                     </div>
                 </SwiperSlide>
 
@@ -79,7 +79,7 @@ const ClientAdvantages = () => {
                     <div className='bg-white px-4 py-5 text-center rounded-2xl flex flex-col items-center min-h-100'>
                         <img src={save} className='rounded-2xl w-35 mb-5' />
                         <h4 className='text-lg font-semibold pb-5 capitalize'>Խնայել Ժամանակը</h4>
-                        <p className='text-[13px] text-gray-500'>Ժամերով, նույնիսկ օրերով փնտրտուքները այլևս ավարտված են. Lovess հավելվածում կարող եք գտնել ձեզ անհրաժեշտ ծառայություններ մատուցող մասնագետին մի քանի րոպեում՝ ուղղակի թերթելով հավելվածը։</p>
+                        <p className='text-[13px] text-gray-500'>Ժամերով, նույնիսկ օրերով փնտրտուքները այլևս ավարտված են. Fenix հավելվածում կարող եք գտնել ձեզ անհրաժեշտ ծառայություններ մատուցող մասնագետին մի քանի րոպեում՝ ուղղակի թերթելով հավելվածը։</p>
                     </div>
                 </SwiperSlide>
             </Swiper>

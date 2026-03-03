@@ -71,7 +71,7 @@ const WorkerAdvantages = () => {
                     <div className='bg-white px-4 py-5 text-center rounded-2xl flex flex-col items-center min-h-100'>
                         <img src={coins} className='rounded-2xl w-35 mb-5' />
                         <h4 className='text-lg font-semibold pb-5 capitalize'>Ստացեք բոնուսներ և միավորներ</h4>
-                        <p className='text-[13px] text-gray-500'>Zoreli-ում ինչպես ծառայություն մատուցողները, այնպես էլ ծառայությունից օգտվողները ստանում են բոնուսներ։ Աշխատանքը կատարելու համար ստացեք բոնուսներ, նաև ստացեք միավորներ՝ ձեր ընկերներին հարթակ հրավիրելու համար։</p>
+                        <p className='text-[13px] text-gray-500'>Fenix-ում ինչպես ծառայություն մատուցողները, այնպես էլ ծառայությունից օգտվողները ստանում են բոնուսներ։ Աշխատանքը կատարելու համար ստացեք բոնուսներ, նաև ստացեք միավորներ՝ ձեր ընկերներին հարթակ հրավիրելու համար։</p>
                     </div>
                 </SwiperSlide>
 
@@ -79,7 +79,7 @@ const WorkerAdvantages = () => {
                     <div className='bg-white px-4 py-5 text-center rounded-2xl flex flex-col items-center min-h-100'>
                         <img src={onTime} className='rounded-2xl w-35 mb-5' />
                         <h4 className='text-lg font-semibold pb-5 capitalize'>Ստացեք ապահով վճարումներ առանց ուշացումների</h4>
-                        <p className='text-[13px] text-gray-500'>L:ovess-ում բոլոր աշխատանքները վճարվում են հավելվածի ներսում և ժամանակին։ Դուք կարող եք կենտրոնանալ ձեր աշխատանքի վրա, իսկ մենք կհոգանք մնացածի մասին։</p>
+                        <p className='text-[13px] text-gray-500'>Fenix-ում բոլոր աշխատանքները վճարվում են հավելվածի ներսում և ժամանակին։ Դուք կարող եք կենտրոնանալ ձեր աշխատանքի վրա, իսկ մենք կհոգանք մնացածի մասին։</p>
                     </div>
                 </SwiperSlide>
             </Swiper>

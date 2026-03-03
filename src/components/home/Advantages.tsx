@@ -13,7 +13,7 @@ import chat from '../../assets/images/chat.png'
 const Advantages = () => {
     return (
         <div className='py-10 px-4'>
-            <h3 className='text-2xl text-center pb-10 px-2'>Lovess - ի Առավելությունները</h3>
+            <h3 className='text-2xl text-center pb-10 px-2'>Fenix - ի Առավելությունները</h3>
             <Swiper
                 modules={[Autoplay]}
                 pagination={{ clickable: true }}
@@ -39,7 +39,7 @@ const Advantages = () => {
                     <div className='bg-white px-4 py-5 text-center rounded-2xl flex flex-col items-center min-h-100'>
                         <img src={good} className='rounded-2xl w-35 mb-5' />
                         <h4 className='text-lg font-semibold pb-5 capitalize'>Հմուտ Մասնագետներ</h4>
-                        <p className='text-[13px] text-gray-500'>Ընտրելով Lovess հարթակը՝ դուք հայտնվում եք ապահով ձեռքերում, քանի որ մեզ մոտ յուրաքանչյուր մասնագետ անցնում է պարտադիր ստուգում։</p>
+                        <p className='text-[13px] text-gray-500'>Ընտրելով Fenix հարթակը՝ դուք հայտնվում եք ապահով ձեռքերում, քանի որ մեզ մոտ յուրաքանչյուր մասնագետ անցնում է պարտադիր ստուգում։</p>
                     </div>
                 </SwiperSlide>
 
@@ -63,7 +63,7 @@ const Advantages = () => {
                     <div className='bg-white px-4 py-5 text-center rounded-2xl flex flex-col items-center min-h-100'>
                         <img src={routine} className='rounded-2xl w-35 mb-5' />
                         <h4 className='text-lg font-semibold pb-5 capitalize'>Ճկուն գրաֆիկ</h4>
-                        <p className='text-[13px] text-gray-500'>Lovess - ը միշտ բաց է։ Պատվեր գրանցեք այն ժամանակ, երբ ձեզ է հարմար։ Մեզ մոտ պատվեր կարող եք գրանցել անգամ նույն օրը։</p>
+                        <p className='text-[13px] text-gray-500'>Fenix - ը միշտ բաց է։ Պատվեր գրանցեք այն ժամանակ, երբ ձեզ է հարմար։ Մեզ մոտ պատվեր կարող եք գրանցել անգամ նույն օրը։</p>
                     </div>
                 </SwiperSlide>
 

@@ -3,9 +3,8 @@ import { NavLink } from "react-router-dom"
 
 const BurgerMenu = ({ burgerIsOpen }: { burgerIsOpen: boolean }) => {
     return (
-        <div className={`fixed top-18 left-0 w-screen h-screen overflow-y-auto px-5 pt-10 z-5 bg-white border-t border-gray-400
-        transform transition-transform duration-300 ease-in-out ${burgerIsOpen ? "translate-x-0" : "-translate-x-full"}
-    `}>
+        <div className={`fixed top-17 left-0 w-screen h-screen overflow-y-auto px-5 pt-10 z-5 bg-white border-t border-[#502E90]
+        transform transition-transform duration-300 ease-in-out ${burgerIsOpen ? "translate-x-0" : "-translate-x-full"}`}>
             <div>
                 <ul className="flex flex-col gap-3">
                     <li>
