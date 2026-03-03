@@ -13,7 +13,7 @@ import save from '../../assets/images/save-time.png'
 const ClientAdvantages = () => {
     return (
         <div className='py-10'>
-            <h3 className='text-2xl text-center pb-10 px-2'>Lovess-ի ձեզ անհրաժեշտ ծառայությունները օգտագործելու առավելությունները</h3>
+            <h3 className='text-2xl text-center pb-10 px-2'>Fenix-ի ձեզ անհրաժեշտ ծառայությունները օգտագործելու առավելությունները</h3>
             <Swiper
                 modules={[Autoplay]}
                 pagination={{ clickable: true }}

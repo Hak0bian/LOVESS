@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom'
-import logo from '../assets/images/logo.png'
+import logo from '../assets/images/fenixLogo.png'
 import { FiMail } from "react-icons/fi";
 import { useAppSelector } from '../store/hooks';
 
